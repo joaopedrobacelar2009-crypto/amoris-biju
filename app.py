@@ -163,9 +163,9 @@ def proteger_rotas_admin():
         auth = request.authorization
         if not auth or auth.username != ADMIN_USER or auth.password != ADMIN_PASS:
             return Response(
-                "Acesso restrito à administração da Amora Store.",
+                "Acesso restrito à administração da Amoris Biju.",
                 401,
-                {"WWW-Authenticate": 'Basic realm="Area Admin Amora Store"'}
+                {"WWW-Authenticate": 'Basic realm="Area Admin Amoris Biju"'}
             )
 
 # --- ROTAS DA LOJA ---
