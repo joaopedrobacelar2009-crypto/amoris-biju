@@ -6,7 +6,7 @@ from flask import Flask, render_template, request, jsonify, redirect, url_for, R
 import psycopg2
 
 app = Flask(__name__)
-FICHEIRO_DADOS = "dados_amora.json"
+FICHEIRO_DADOS = "dados_amoris.json"
 DATABASE_URL = os.environ.get("DATABASE_URL")
 
 # Credenciais de acesso à Área Admin
